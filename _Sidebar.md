@@ -1,4 +1,4 @@
-### 📚 Navigation
+### Navigation
 
 *   **[[Home]]**
 
@@ -13,5 +13,5 @@
 ---
 #### **Project Links**
 *   [**Main Repository**](https://github.com/agnosto/fansly-scraper)
-*   [**Project Roadmap**](https://github.com/agnosto/fansly-scraper/projects/1)
+*   [**Project Roadmap**](https://github.com/users/agnosto/projects/1/views/1)
 *   [**Report a Bug**](https://github.com/agnosto/fansly-scraper/issues/new?template=bug_report.md)
