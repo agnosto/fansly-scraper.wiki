@@ -15,7 +15,11 @@ This wiki is the official source of information for setting up and configuring t
 **Note:** If a `config.toml` file exists in the same directory as the executable, that file will be used instead.
 
 ---
+### Command Line Usage
 
+[[Command‐Line-Usage]] - To get example commands and information about the available cli flags to use with the program
+
+---
 ### Configuration Guides
 
 Select a category below to view the available settings and instructions.
