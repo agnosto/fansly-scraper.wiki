@@ -1,6 +1,7 @@
 ### Navigation
 
 *   **[[Home]]**
+*   **[[Command‐Line-Usage]]**
 
 ---
 #### **Configuration**
