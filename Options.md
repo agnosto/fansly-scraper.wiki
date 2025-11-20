@@ -8,8 +8,21 @@
 | [skip_previews](#preview-files) | Skip downloading preview images/videos for posts and messages | true | true/false |
 | [use_content_as_filename](#readable-filenames) | Generate human-readable filenames from post/message content. | false | true/false |
 | [content_filename_template](#readable-filenames) | Template for readable filenames. See variables below. | "{date}-{content}_{index}" | "{date}-{content}" |
+| [date_format](#date-format) | String | `"20060102"` | Defines the date format used in filenames when `use_content_as_filename` is true. It uses Go's unique time formatting layout. See below for examples. |
+| `content_filename_length` | Integer | `50` | Sets the maximum number of characters from a post's caption to be used in the filename. |
 | [download_media_type](#filtering-by-media-type)   | Download only specific media. Options: `all`, `images`, `videos`, `audio.` | "all"   | "videos"  |
 | [skip_downloaded_posts](#skipping-processed-posts) | Skip posts that have already been processed to speed up subsequent runs.   | false  | true/false  |
+
+### **Date Format**
+
+Go uses a special reference date to define time formats: `Mon Jan 2 15:04:05 MST 2006`. To get your desired format, you write out this reference date in that format.
+
+Here are some common examples:
+
+-   **YYYY-MM-DD** (with dashes): `"2006-01-02"`
+-   **YYYYMMDD** (no separator): `"20060102"` (Default)
+-   **DD-MM-YYYY**: `"02-01-2006"`
+-   **MM-DD-YYYY**: `"01-02-2006"`
 
 ### M3U8 Video Download
 
