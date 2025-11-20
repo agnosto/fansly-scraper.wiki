@@ -1,5 +1,6 @@
 # Command-Line Usage
 
+
 The Fansly Scraper can be operated in two main modes:
 
 -   **TUI Mode (Terminal User Interface):** If you run the application with **no flags**, it will launch an interactive, menu-driven interface. This is the recommended way for most users to manage downloads and settings.
@@ -48,6 +49,21 @@ This is the core feature for bulk-downloading content from a specific creator.
 
 # Download only stories
 ./fansly-scraper --username creator_username --download stories
+```
+
+### Downloading Specific Walls
+
+Creators often organize content into different "Walls" (e.g., "Main Feed", "Premium", "Archive"). You can filter your download to a specific wall using its ID.
+
+> **Note:** If you specify a wall, the scraper defaults to downloading **only** the timeline. If you want messages and stories included as well, you must explicitly add `--download all`.
+
+```bash
+# Download ONLY the timeline posts from a specific Wall
+# (Automatically implies --download timeline)
+./fansly-scraper --username creator_username --wall 793928278367805440
+
+# Download a specific Wall timeline AND messages/stories
+./fansly-scraper --username creator_username --wall 793928278367805440 --download all
 ```
 
 ### Monitoring for Livestreams
