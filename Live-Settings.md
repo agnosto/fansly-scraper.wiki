@@ -12,6 +12,7 @@
 | [record_chat](#recorded-chat) | Save chat messages from streams to a json file* | true | true/false |
 | [ffmpeg_recording_options](#custom-ffmpeg-options) | Custom FFmpeg arguments for the initial stream recording. Leave empty to use application defaults. | "" | "-c:v libx264 -crf 23" |
 | [ffmpeg_conversion_options](#custom-ffmpeg-options)  | Custom FFmpeg arguments for the post-recording conversion. Overrides the default -c copy. | "" | "-c copy -movflags +faststart" |
+| check_interval | Time (in seconds) to wait between checks when a model is offline. | 60 | 30 |
 
 ### Custom FFmpeg Options
 For advanced users, you can directly control the arguments passed to FFmpeg for both recording and post-processing.
