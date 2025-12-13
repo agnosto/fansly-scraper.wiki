@@ -12,6 +12,7 @@
 | `content_filename_length` | Integer | `50` | Sets the maximum number of characters from a post's caption to be used in the filename. |
 | [download_media_type](#filtering-by-media-type)   | Download only specific media. Options: `all`, `images`, `videos`, `audio.` | "all"   | "videos"  |
 | [skip_downloaded_posts](#skipping-processed-posts) | Skip posts that have already been processed to speed up subsequent runs.   | false  | true/false  |
+| [post_limit](#limiting-download-count) | Limit the download to the specified number of most recent items. | 0 | 50 |
 
 ### **Date Format**
 
@@ -78,3 +79,16 @@ Preview files are typically lower quality or shorter versions of the main media 
 - Avoid duplicate/similar content
 
 Preview files are usually named with a `_preview` suffix (e.g., `postid_mediaid_preview.jpg`).
+
+
+### Limiting Download Count
+
+The `post_limit` option allows you to restrict the download to only the *X* most recent items. This is particularly useful if you want to quickly grab the latest content from a creator with a massive history without checking thousands of old posts.
+
+- **`0`**: Downloads everything (Default).
+- **`> 0`**: Downloads only the specified number of recent items.
+
+This limit applies to **Timeline Posts** and **Messages**. For example, setting `post_limit = 50` will download the 50 most recent timeline posts and the 50 most recent messages.
+
+> [!NOTE]
+> This feature optimizes API usage. Once the scraper has fetched the requested number of items, it stops asking the Fansly API for more data. This makes it significantly faster than downloading all metadata and filtering later.
