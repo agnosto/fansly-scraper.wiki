@@ -47,7 +47,7 @@ The setting is not case-sensitive, and both singular and plural forms work (e.g.
 
 ### Skipping Processed Posts
 
-Set `skip_downloaded_posts` to `true` to dramatically speed up re-running the scraper on a creator you have already downloaded. When enabled, the application keeps a record of every post it successfully processes in its local database (`downloads.db`). On future runs, it will skip any post ID that is already in its records, avoiding the need to re-fetch and check media for that post.
+Set `skip_downloaded_posts` to `true` to dramatically speed up re-running the scraper on a creator you have already downloaded. When enabled, the application keeps a record of every post it successfully processes in its local database (`downloads.db`, see the Database Location section of [[Home]]). On future runs, it will skip any post ID that is already in its records, avoiding the need to re-fetch and check media for that post.
 
 > [!WARNING]
 > Due to API rate limits or network issues, it's possible for the application to mark a post as "processed" even if some of its media failed to download. If you suspect content is missing from a previous run, it is recommended to temporarily set `skip_downloaded_posts = false` to force the scraper to re-check all of the creator's posts for any missing files.
